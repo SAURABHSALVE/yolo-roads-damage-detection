@@ -1,0 +1,201 @@
+2026-03-12 19:28:14,269 [INFO] Road Damage Detection - Data Pipeline
+2026-03-12 19:28:14,269 [INFO] Log file: C:\Users\HP\Downloads\road-damage-detection\logs\pipeline_20260312_192814.log
+2026-03-12 19:28:14,269 [INFO] Python: C:\Users\HP\AppData\Local\Programs\Python\Python311\python.exe
+2026-03-12 19:28:14,269 [INFO] Working dir: C:\Users\HP\Downloads\road-damage-detection
+2026-03-12 19:28:14,269 [INFO] 
+2026-03-12 19:28:14,269 [INFO] =======================================================
+2026-03-12 19:28:14,269 [INFO]   STEP 1: DATA VALIDATION
+2026-03-12 19:28:14,269 [INFO] =======================================================
+2026-03-12 19:28:14,557 [INFO]   =================================================================
+2026-03-12 19:28:14,557 [INFO]     DATA VALIDATION REPORT
+2026-03-12 19:28:14,561 [INFO]   =================================================================
+2026-03-12 19:28:14,561 [INFO]   
+2026-03-12 19:28:14,561 [INFO]     [PASS]  [train] Schema check
+2026-03-12 19:28:14,561 [INFO]              Keys present: ['images', 'annotations', 'categories', 'type', 'info', 'licenses']
+2026-03-12 19:28:14,563 [INFO]     [PASS]  [train] Category IDs unique
+2026-03-12 19:28:14,563 [INFO]              2 categories: ['Pothole', 'Net']
+2026-03-12 19:28:14,563 [INFO]     [PASS]  [train] All JSON images exist on disk
+2026-03-12 19:28:14,563 [INFO]              2400 images verified
+2026-03-12 19:28:14,563 [INFO]     [WARN]  [train] Orphan images (on disk, not in JSON)
+2026-03-12 19:28:14,563 [INFO]              600 image files have no annotations
+2026-03-12 19:28:14,563 [INFO]              Examples: ['n00041-2023-10-21_07-11-46-858.jpg', 'n00041-2023-10-31_14-57-48-199.jpg', 'n00095-2023-10-11_09-30-53-155.jpg']
+2026-03-12 19:28:14,563 [INFO]     [PASS]  [train] Annotation IDs unique
+2026-03-12 19:28:14,563 [INFO]              3277 annotations
+2026-03-12 19:28:14,563 [INFO]     [PASS]  [train] Image references valid
+2026-03-12 19:28:14,567 [INFO]     [PASS]  [train] Category references valid
+2026-03-12 19:28:14,567 [INFO]     [PASS]  [train] Bbox format valid
+2026-03-12 19:28:14,567 [INFO]              All bboxes have 4 values
+2026-03-12 19:28:14,567 [INFO]     [PASS]  [train] Bbox dimensions valid
+2026-03-12 19:28:14,567 [INFO]              All bboxes have positive width/height
+2026-03-12 19:28:14,567 [INFO]     [PASS]  [train] Bboxes within image bounds
+2026-03-12 19:28:14,571 [INFO]     [PASS]  [train] No duplicate filenames
+2026-03-12 19:28:14,571 [INFO]              2400 unique images
+2026-03-12 19:28:14,571 [INFO]     [PASS]  [train] Class balance acceptable
+2026-03-12 19:28:14,571 [INFO]              Net: 2177, Pothole: 1100
+2026-03-12 19:28:14,571 [INFO]     [PASS]  [val] Schema check
+2026-03-12 19:28:14,571 [INFO]              Keys present: ['images', 'annotations', 'categories', 'type', 'info', 'licenses']
+2026-03-12 19:28:14,571 [INFO]     [PASS]  [val] Category IDs unique
+2026-03-12 19:28:14,571 [INFO]              2 categories: ['Pothole', 'Net']
+2026-03-12 19:28:14,575 [INFO]     [FAIL]  [val] Missing image files
+2026-03-12 19:28:14,575 [INFO]              600 images in JSON but not on disk
+2026-03-12 19:28:14,575 [INFO]              Examples: ['n00041-2023-10-21_07-11-46-858.jpg', 'n00041-2023-10-31_14-57-48-199.jpg', 'n00095-2023-10-11_09-30-53-155.jpg']
+2026-03-12 19:28:14,577 [INFO]     [WARN]  [val] Orphan images (on disk, not in JSON)
+2026-03-12 19:28:14,577 [INFO]              462 image files have no annotations
+2026-03-12 19:28:14,577 [INFO]              Examples: ['n00094-2023-10-11_12-01-27-579.jpg', 'n00105-2023-10-31_10-05-51-122.jpg', 'n00156-2023-10-11_10-57-39-370.jpg']
+2026-03-12 19:28:14,579 [INFO]     [PASS]  [val] Annotation IDs unique
+2026-03-12 19:28:14,579 [INFO]              814 annotations
+2026-03-12 19:28:14,579 [INFO]     [PASS]  [val] Image references valid
+2026-03-12 19:28:14,579 [INFO]     [PASS]  [val] Category references valid
+2026-03-12 19:28:14,579 [INFO]     [PASS]  [val] Bbox format valid
+2026-03-12 19:28:14,579 [INFO]              All bboxes have 4 values
+2026-03-12 19:28:14,579 [INFO]     [PASS]  [val] Bbox dimensions valid
+2026-03-12 19:28:14,579 [INFO]              All bboxes have positive width/height
+2026-03-12 19:28:14,579 [INFO]     [PASS]  [val] Bboxes within image bounds
+2026-03-12 19:28:14,579 [INFO]     [PASS]  [val] No duplicate filenames
+2026-03-12 19:28:14,579 [INFO]              600 unique images
+2026-03-12 19:28:14,579 [INFO]     [PASS]  [val] Class balance acceptable
+2026-03-12 19:28:14,586 [INFO]              Net: 543, Pothole: 271
+2026-03-12 19:28:14,586 [INFO]   
+2026-03-12 19:28:14,588 [INFO]   =================================================================
+2026-03-12 19:28:14,589 [INFO]     SUMMARY: 21/24 passed, 2 warnings, 1 failures
+2026-03-12 19:28:14,590 [INFO]   =================================================================
+2026-03-12 19:28:14,590 [ERROR]   Step 1 FAILED (exit code 1)
+2026-03-12 19:28:14,590 [WARNING]   Validation had failures - continuing anyway (check warnings)
+2026-03-12 19:28:14,590 [INFO] 
+2026-03-12 19:28:14,590 [INFO] =======================================================
+2026-03-12 19:28:14,590 [INFO]   STEP 2: TRAIN/VAL SPLIT
+2026-03-12 19:28:14,595 [INFO] =======================================================
+2026-03-12 19:28:15,394 [INFO]   Loading C:\Users\HP\Downloads\road-damage-detection\train.json...
+2026-03-12 19:28:15,396 [INFO]     Total images: 2400, annotations: 3277
+2026-03-12 19:28:15,396 [INFO]   
+2026-03-12 19:28:15,398 [INFO]   =======================================================
+2026-03-12 19:28:15,398 [INFO]     SPLIT RESULTS (val_ratio=0.2, seed=42)
+2026-03-12 19:28:15,398 [INFO]   =======================================================
+2026-03-12 19:28:15,400 [INFO]   
+2026-03-12 19:28:15,400 [INFO]                     Train      Val    Total
+2026-03-12 19:28:15,402 [INFO]           Images     1920      480     2400
+2026-03-12 19:28:15,405 [INFO]      Annotations     2603      674     3277
+2026-03-12 19:28:15,405 [INFO]   
+2026-03-12 19:28:15,407 [INFO]     Per-category annotation counts:
+2026-03-12 19:28:15,407 [INFO]          Pothole:  train=  868  val=  232
+2026-03-12 19:28:15,409 [INFO]              Net:  train= 1735  val=  442
+2026-03-12 19:28:15,455 [INFO]   
+2026-03-12 19:28:15,469 [INFO]     Saved: C:\Users\HP\Downloads\road-damage-detection\train.json
+2026-03-12 19:28:15,478 [INFO]     Saved: C:\Users\HP\Downloads\road-damage-detection\val.json
+2026-03-12 19:28:15,478 [INFO]   
+2026-03-12 19:28:15,482 [INFO]     NOTE: Images stay in the 'train/' folder. Both splits reference
+2026-03-12 19:28:15,482 [INFO]     the same image directory. No files were moved or copied.
+2026-03-12 19:28:15,486 [INFO]   Completed in 0.8s
+2026-03-12 19:28:15,488 [INFO] 
+2026-03-12 19:28:15,489 [INFO] =======================================================
+2026-03-12 19:28:15,491 [INFO]   STEP 3: EDA REPORT
+2026-03-12 19:28:15,491 [INFO] =======================================================
+2026-03-12 19:28:22,199 [INFO]   Generating EDA report (2603 annotations, 1920 images)...
+2026-03-12 19:28:22,199 [INFO]   
+2026-03-12 19:28:22,199 [INFO]     Saved: C:\Users\HP\Downloads\road-damage-detection\reports\01_category_distribution.png
+2026-03-12 19:28:22,199 [INFO]     Saved: C:\Users\HP\Downloads\road-damage-detection\reports\02_annotations_per_image.png
+2026-03-12 19:28:22,199 [INFO]     Saved: C:\Users\HP\Downloads\road-damage-detection\reports\03_bbox_size_scatter.png
+2026-03-12 19:28:22,199 [INFO]     Saved: C:\Users\HP\Downloads\road-damage-detection\reports\04_bbox_area_distribution.png
+2026-03-12 19:28:22,199 [INFO]     Saved: C:\Users\HP\Downloads\road-damage-detection\reports\05_spatial_heatmap.png
+2026-03-12 19:28:22,199 [INFO]     Saved: C:\Users\HP\Downloads\road-damage-detection\reports\06_aspect_ratio_boxplot.png
+2026-03-12 19:28:22,199 [INFO]   
+2026-03-12 19:28:22,199 [INFO]   All charts saved to: C:\Users\HP\Downloads\road-damage-detection\reports/
+2026-03-12 19:28:22,199 [INFO]   Completed in 6.7s
+2026-03-12 19:28:22,206 [INFO] 
+2026-03-12 19:28:22,206 [INFO] =======================================================
+2026-03-12 19:28:22,206 [INFO]   STEP 4: COCO -> YOLO CONVERSION
+2026-03-12 19:28:22,206 [INFO] =======================================================
+2026-03-12 19:28:25,770 [INFO]   Converting COCO -> YOLO format...
+2026-03-12 19:28:25,770 [INFO]   
+2026-03-12 19:28:25,770 [INFO]     (Only creating label files - images stay in place to save disk space)
+2026-03-12 19:28:25,770 [INFO]   
+2026-03-12 19:28:25,770 [INFO]     [train] Converted: 1920 labels, Skipped: 0
+2026-03-12 19:28:25,786 [INFO]     [val] Converted: 0 labels, Skipped: 480
+2026-03-12 19:28:25,786 [INFO]   
+2026-03-12 19:28:25,786 [INFO]     Class mapping (COCO -> YOLO):
+2026-03-12 19:28:25,786 [INFO]       Pothole (coco_id=1) -> yolo_class=0
+2026-03-12 19:28:25,786 [INFO]       Net (coco_id=2) -> yolo_class=1
+2026-03-12 19:28:25,786 [INFO]   
+2026-03-12 19:28:25,786 [INFO]     dataset.yaml: C:\Users\HP\Downloads\road-damage-detection\yolo_dataset\dataset.yaml
+2026-03-12 19:28:25,791 [INFO]   
+2026-03-12 19:28:25,791 [INFO]   Done! Output structure:
+2026-03-12 19:28:25,792 [INFO]     C:\Users\HP\Downloads\road-damage-detection\yolo_dataset/labels/train/  (.txt label files)
+2026-03-12 19:28:25,793 [INFO]     C:\Users\HP\Downloads\road-damage-detection\yolo_dataset/labels/val/
+2026-03-12 19:28:25,793 [INFO]     C:\Users\HP\Downloads\road-damage-detection\yolo_dataset/dataset.yaml
+2026-03-12 19:28:25,794 [INFO]   
+2026-03-12 19:28:25,794 [INFO]     Images referenced from: C:\Users\HP\Downloads\road-damage-detection\train/
+2026-03-12 19:28:25,794 [INFO]   Completed in 3.6s
+2026-03-12 19:28:25,796 [INFO] 
+2026-03-12 19:28:25,797 [INFO] =======================================================
+2026-03-12 19:28:25,797 [INFO]   STEP 5: POST-CONVERSION VALIDATION
+2026-03-12 19:28:25,799 [INFO] =======================================================
+2026-03-12 19:28:26,080 [INFO]   =================================================================
+2026-03-12 19:28:26,080 [INFO]     DATA VALIDATION REPORT
+2026-03-12 19:28:26,080 [INFO]   =================================================================
+2026-03-12 19:28:26,083 [INFO]   
+2026-03-12 19:28:26,083 [INFO]     [PASS]  [train] Schema check
+2026-03-12 19:28:26,083 [INFO]              Keys present: ['images', 'annotations', 'categories', 'type', 'info', 'licenses']
+2026-03-12 19:28:26,083 [INFO]     [PASS]  [train] Category IDs unique
+2026-03-12 19:28:26,083 [INFO]              2 categories: ['Pothole', 'Net']
+2026-03-12 19:28:26,083 [INFO]     [PASS]  [train] All JSON images exist on disk
+2026-03-12 19:28:26,083 [INFO]              1920 images verified
+2026-03-12 19:28:26,083 [INFO]     [WARN]  [train] Orphan images (on disk, not in JSON)
+2026-03-12 19:28:26,083 [INFO]              1080 image files have no annotations
+2026-03-12 19:28:26,083 [INFO]              Examples: ['n00028-2023-10-11_09-44-55-834.jpg', 'n00087-2023-10-21_10-40-28-551.jpg', 'n00180-2023-10-11_09-14-00-074.jpg']
+2026-03-12 19:28:26,083 [INFO]     [PASS]  [train] Annotation IDs unique
+2026-03-12 19:28:26,083 [INFO]              2603 annotations
+2026-03-12 19:28:26,090 [INFO]     [PASS]  [train] Image references valid
+2026-03-12 19:28:26,090 [INFO]     [PASS]  [train] Category references valid
+2026-03-12 19:28:26,091 [INFO]     [PASS]  [train] Bbox format valid
+2026-03-12 19:28:26,092 [INFO]              All bboxes have 4 values
+2026-03-12 19:28:26,092 [INFO]     [PASS]  [train] Bbox dimensions valid
+2026-03-12 19:28:26,093 [INFO]              All bboxes have positive width/height
+2026-03-12 19:28:26,093 [INFO]     [PASS]  [train] Bboxes within image bounds
+2026-03-12 19:28:26,093 [INFO]     [PASS]  [train] No duplicate filenames
+2026-03-12 19:28:26,094 [INFO]              1920 unique images
+2026-03-12 19:28:26,094 [INFO]     [PASS]  [train] Class balance acceptable
+2026-03-12 19:28:26,096 [INFO]              Net: 1735, Pothole: 868
+2026-03-12 19:28:26,096 [INFO]     [PASS]  [val] Schema check
+2026-03-12 19:28:26,099 [INFO]              Keys present: ['images', 'annotations', 'categories', 'type', 'info', 'licenses']
+2026-03-12 19:28:26,101 [INFO]     [PASS]  [val] Category IDs unique
+2026-03-12 19:28:26,101 [INFO]              2 categories: ['Pothole', 'Net']
+2026-03-12 19:28:26,103 [INFO]     [FAIL]  [val] Missing image files
+2026-03-12 19:28:26,103 [INFO]              480 images in JSON but not on disk
+2026-03-12 19:28:26,103 [INFO]              Examples: ['n00105-2023-10-11_09-30-15-851.jpg', 'n00147-2023-10-21_14-13-18-426.jpg', 'n00037-2023-10-11_14-05-22-095.jpg']
+2026-03-12 19:28:26,105 [INFO]     [WARN]  [val] Orphan images (on disk, not in JSON)
+2026-03-12 19:28:26,105 [INFO]              462 image files have no annotations
+2026-03-12 19:28:26,105 [INFO]              Examples: ['n00103-2023-10-21_07-31-35-315.jpg', 'n00180-2023-10-11_08-51-18-224.jpg', 'n00100-2023-10-11_09-10-35-178.jpg']
+2026-03-12 19:28:26,107 [INFO]     [PASS]  [val] Annotation IDs unique
+2026-03-12 19:28:26,109 [INFO]              674 annotations
+2026-03-12 19:28:26,109 [INFO]     [PASS]  [val] Image references valid
+2026-03-12 19:28:26,111 [INFO]     [PASS]  [val] Category references valid
+2026-03-12 19:28:26,112 [INFO]     [PASS]  [val] Bbox format valid
+2026-03-12 19:28:26,112 [INFO]              All bboxes have 4 values
+2026-03-12 19:28:26,112 [INFO]     [PASS]  [val] Bbox dimensions valid
+2026-03-12 19:28:26,116 [INFO]              All bboxes have positive width/height
+2026-03-12 19:28:26,116 [INFO]     [PASS]  [val] Bboxes within image bounds
+2026-03-12 19:28:26,116 [INFO]     [PASS]  [val] No duplicate filenames
+2026-03-12 19:28:26,116 [INFO]              480 unique images
+2026-03-12 19:28:26,116 [INFO]     [PASS]  [val] Class balance acceptable
+2026-03-12 19:28:26,116 [INFO]              Net: 442, Pothole: 232
+2026-03-12 19:28:26,116 [INFO]   
+2026-03-12 19:28:26,116 [INFO]   =================================================================
+2026-03-12 19:28:26,116 [INFO]     SUMMARY: 21/24 passed, 2 warnings, 1 failures
+2026-03-12 19:28:26,122 [INFO]   =================================================================
+2026-03-12 19:28:26,125 [ERROR]   Step 5 FAILED (exit code 1)
+2026-03-12 19:28:26,126 [INFO] 
+2026-03-12 19:28:26,127 [INFO] =======================================================
+2026-03-12 19:28:26,131 [INFO]   PIPELINE SUMMARY
+2026-03-12 19:28:26,131 [INFO] =======================================================
+2026-03-12 19:28:26,133 [INFO] 
+2026-03-12 19:28:26,133 [INFO]   Step                      Status         Time
+2026-03-12 19:28:26,133 [INFO]   ------------------------- ---------- --------
+2026-03-12 19:28:26,135 [INFO]   Data Validation           FAILED         0.3s
+2026-03-12 19:28:26,135 [INFO]   Train/Val Split           OK             0.8s
+2026-03-12 19:28:26,135 [INFO]   EDA Report                OK             6.7s
+2026-03-12 19:28:26,138 [INFO]   COCO -> YOLO              OK             3.6s
+2026-03-12 19:28:26,138 [INFO]   Post Validation           FAILED         0.3s
+2026-03-12 19:28:26,138 [INFO] 
+2026-03-12 19:28:26,138 [INFO]   Total pipeline time: 11.9s
+2026-03-12 19:28:26,138 [INFO]   Log saved to: C:\Users\HP\Downloads\road-damage-detection\logs\pipeline_20260312_192814.log
+2026-03-12 19:28:26,138 [WARNING]   2 step(s) had issues - review logs above

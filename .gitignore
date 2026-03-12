@@ -1,0 +1,21 @@
+# Image data (too large for GitHub)
+train/
+val/
+
+# JSON annotation files
+train.json
+val.json
+train_original_backup.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/

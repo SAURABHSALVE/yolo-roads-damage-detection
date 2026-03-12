@@ -1,0 +1,9 @@
+# Road Damage Detection - YOLO Dataset Config
+# Images are referenced from original folders (not copied)
+
+path: C:\Users\HP\Downloads\road-damage-detection\yolo_dataset
+train: C:\Users\HP\Downloads\road-damage-detection\train
+val: C:\Users\HP\Downloads\road-damage-detection\val
+
+nc: 2
+names: ['Pothole', 'Net']
