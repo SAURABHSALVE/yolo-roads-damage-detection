@@ -8,9 +8,11 @@ A complete **data engineering pipeline** for road damage detection using YOLOv8.
 
 ## Sample Detection
 
-![Road Damage Detection - Bounding Box Visualization](visualizations/viz_n00127-2023-10-11_10-49-19-189.jpg)
+![Road Damage Detection - Sample 1](visualizations/viz_n00127-2023-10-11_10-49-19-189.jpg)
 
-*Bounding box visualization showing detected road damage categories (Red: Pothole, Blue: Net Crack)*
+![Road Damage Detection - Sample 2](visualizations/viz_n00135-2023-10-11_10-15-36-671.jpg)
+
+*Bounding box visualizations showing detected road damage categories (Red: Pothole, Blue: Net Crack)*
 
 ---
 
